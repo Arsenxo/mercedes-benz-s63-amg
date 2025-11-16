@@ -1,51 +1,91 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>W221 AMG - Мой Эдит</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght=300;400;700&display=swap" rel="stylesheet">
-</head>
-<body>
-
-    <div class="video-background">
-        <video autoplay muted loop id="myVideo">
-            <source src="vid.MOV" type="video/mp4"> 
-            Ваш браузер не поддерживает HTML5 видео.
-        </video>
-
-        <div class="content">
-            <h1 class="main-title">MERCEDES-BENZ S 63 AMG (W221)</h1>
-            <p class="subtitle">Искусство движения. Мой Эдит.</p>
-            <a href="#about" class="cta-button">Узнать больше</a>
+<div class="amg-container-max">
+    <header class="amg-hero-section">
+        <h1 class="amg-title">MERCEDES-BENZ W211 AMG</h1>
+        <h2 class="amg-subtitle">Инженерный Шедевр. Непревзойденная Динамика.</h2>
+        <div class="amg-tagline">
+            E 55 AMG KOMPRESSOR (или E 63 AMG)
         </div>
-    </div>
+    </header>
 
-    <section id="about" class="car-info">
-        <div class="container">
-            <h2 class="section-title">W221 AMG. Эпоха роскоши.</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <h3>Двигатель</h3>
-                    <p>Атмосферный V8 M156. 6.2 литра. Мощь, которая чувствуется.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Момент</h3>
-                    <p>Крутящий момент, который обеспечивает мгновенный отклик и невероятную динамику.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Дизайн</h3>
-                    <p>Идеальное сочетание классической S-Class элегантности и агрессивных линий AMG.</p>
-                </div>
-            </div>
-            <p class="description">Это не просто автомобиль, это заявление. Вершина комфорта и производительности своего времени.</p>
+    <section class="amg-video-section">
+        <div class="amg-video-wrapper">
+            <iframe 
+                src="ПУТЬ_К_ВАШЕМУ_ВИДЕО_ИЛИ_EMBED-КОД"
+                title="Видеообзор Mercedes-Benz W211 AMG" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+        <div class="video-caption">
+            Ваше видео **vid**: Погружение в Легенду E-Класса AMG
         </div>
     </section>
 
-    <footer>
-        <p>&copy; 2024 W221 AMG. Сделано для GitHub Pages.</p>
+    <section class="amg-section amg-intro-text">
+        <h3 class="section-heading">🔥 Рождение Иконы Мощности</h3>
+        <p>
+            Mercedes-Benz W211 AMG — это не просто седан, это **кульминация эпохи бескомпромиссной производительности**. Созданный в Аффальтербахе, этот автомобиль идеально сочетает сдержанную элегантность E-класса с поистине суперкаровской мощностью, спрятанной под капотом. 
+        </p>
+        <p>
+            **E 55 AMG** с его знаменитым компрессорным V8 (M113) выдает чудовищный крутящий момент, доступный с холостых оборотов, обеспечивая **мгновенный и брутальный разгон**. Это автомобиль для тех, кто ценит классический дизайн, но требует абсолютного превосходства на дороге.
+        </p>
+    </section>
+
+    <section class="amg-section amg-specs-section">
+        <h3 class="section-heading">📊 Ключевые Технические Характеристики</h3>
+        <table class="amg-specs-table-max">
+            <tbody>
+                <tr class="spec-row">
+                    <td data-label="Двигатель">Двигатель</td>
+                    <td class="spec-value">V8 Kompressor (M113K)</td>
+                </tr>
+                <tr class="spec-row">
+                    <td data-label="Объем">Объем</td>
+                    <td class="spec-value">5439 см³</td>
+                </tr>
+                <tr class="spec-row">
+                    <td data-label="Мощность">Мощность (E 55 AMG)</td>
+                    <td class="spec-value">476 л.с. (350 кВт)</td>
+                </tr>
+                <tr class="spec-row">
+                    <td data-label="Крутящий момент">Крутящий Момент</td>
+                    <td class="spec-value">700 Н⋅м @ 2650 об/мин</td>
+                </tr>
+                <tr class="spec-row">
+                    <td data-label="Разгон 0-100 км/ч">Разгон 0-100 км/ч</td>
+                    <td class="spec-value">~4.7 сек.</td>
+                </tr>
+                <tr class="spec-row">
+                    <td data-label="Трансмиссия">Трансмиссия</td>
+                    <td class="spec-value">AMG SPEEDSHIFT 5G-Tronic</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="specs-note">*Характеристики указаны для E 55 AMG (2002-2006). E 63 AMG (2006-2009) оснащался атмосферным M156 (6.2L, 514 л.с.).</p>
+    </section>
+    
+    <section class="amg-section amg-features-section">
+        <h3 class="section-heading">🎯 Технологии Превосходства AMG</h3>
+        <div class="amg-feature-cards-grid">
+            <div class="amg-card">
+                <h4>Сверхмощный Нагнетатель</h4>
+                <p>Механический нагнетатель Eaton, обеспечивающий мгновенное давление и феноменальную тягу, делая обгон на любой скорости детской забавой.</p>
+            </div>
+            <div class="amg-card">
+                <h4>Адаптивная Подвеска AIRMATIC</h4>
+                <p>Три режима жесткости подвески (Comfort, Sport I, Sport II) позволяют мгновенно адаптировать автомобиль от роскошного круизера до бескомпромиссного спорткара.</p>
+            </div>
+            <div class="amg-card">
+                <h4>AMG High-Performance Тормоза</h4>
+                <p>Усиленная тормозная система с увеличенными перфорированными дисками, гарантирующая уверенное замедление даже при самых высоких нагрузках.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="amg-footer">
+        <p>Посмотрите наше видео **vid** и почувствуйте дух легендарного W211 AMG!</p>
+        <p class="footer-copy">© 2025 AMG Performance. Все права защищены. </p>
     </footer>
 
-</body>
-</html>
+</div>
